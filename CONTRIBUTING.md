@@ -16,7 +16,7 @@ Thanks for helping out. This guide applies to every repository in the JellyStat 
 ## Pull requests
 
 1. For anything bigger than a small fix, open or comment on an issue first so we can agree on the approach.
-2. Fork the repository and create a branch from `main`.
+2. Fork the repository and create a branch from `develop`. Open your pull request against `develop`; pull requests that target `main` will not be accepted.
 3. Keep each pull request to one change, and describe what it does and why.
 4. Make sure the checks pass before asking for review:
    - **UI:** `npm test` (formatting, lint, types and Jest).
